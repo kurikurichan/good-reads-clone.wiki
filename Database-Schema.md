@@ -1,4 +1,5 @@
-![database_schema (2)](https://user-images.githubusercontent.com/8907997/171513345-f87cb2e2-db36-4b24-b12d-110b481c445c.PNG)
+![database_schema (3)](https://user-images.githubusercontent.com/8907997/171514320-cfd8467f-6c6f-4de4-9f63-5bc8350be219.PNG)
+
 
 * Users
 * Deeds
