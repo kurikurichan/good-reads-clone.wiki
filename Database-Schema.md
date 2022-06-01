@@ -1,8 +1,8 @@
-![database_schema](https://user-images.githubusercontent.com/8907997/171296795-108d2855-6932-4f8f-b808-abe92dd03382.PNG)
+![database_schema (2)](https://user-images.githubusercontent.com/8907997/171513345-f87cb2e2-db36-4b24-b12d-110b481c445c.PNG)
 
-*Users
-*Deeds
-*deedList
-*genre_types
-*reviews
-*review_comments
+* Users
+* Deeds
+* deedLists 
+* genre_types
+* reviews
+* review_comments
