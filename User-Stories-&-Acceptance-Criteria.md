@@ -45,9 +45,6 @@
 - As a logged in or logged out user, I want to be able to view a selection of the most recent deedlists.
   - When I'm on the /deedlists page:
     - I can view the ten most recently posted deedlists.
-- As a logged in or logged out user, I want to be able to view a specific deed and its associated deed reviews and those deed review's comments.
-  - When I'm on the /deed/:id page:
-    - I can view the content of the deed, as well as the associated deed review and deed review comments.
 
 ### Updating deedlists
 - As a logged in user, I want to be able to edit my deedlists by clicking an Edit button associated with the deedlist on that deedlist page.
@@ -59,3 +56,9 @@
   - When I'm on the /deedlist/:id/edit page:
     - I can click "Delete" to permanently delete a deedlist I have posted.
 
+## Deed
+
+### View deed
+- As a logged in or logged out user, I want to be able to view a specific deed and its associated deed reviews and those deed review's comments.
+  - When I'm on the /deed/:id page:
+    - I can view the content of the deed, as well as the associated deed review and deed review comments.
