@@ -34,8 +34,8 @@
 * Logged in users can create a review comment
   * Users can write text for a comment
 * Logged in users can edit comments they own
-** Logged in users can delete comments they own
+* Logged in users can delete comments they own
 
 ## Bonus Features
-* Search across multiple models
-* Tags
+* Search for haunts
+* Display haunts with specific genre
