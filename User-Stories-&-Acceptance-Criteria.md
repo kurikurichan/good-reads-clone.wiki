@@ -59,20 +59,38 @@
   - When I'm on the `/new-hauntlist` page:
     - I can write and submit a new hauntlist
 
+**Acceptance Criteria**
+* User must be logged in
+* Logged in user posts new list to /hauntlists
+
 ### View hauntlists
 - As a logged in or logged out user, I want to be able to view a selection of the most recent hauntlists.
   - When I'm on the /hauntlists page:
     - I can view the ten most recently posted hauntlists.
+
+**Acceptance Criteria**
+* User does not have to be logged in 
+* View 10 most recently posted hauntlists
 
 ### Updating hauntlists
 - As a logged in user, I want to be able to edit my hauntlists by clicking an Edit button associated with the hauntlist on that hauntlist page.
   - When I'm on the /hauntlist/:id, or /users/:id/hauntlist pages:
     - I can click the status to make a change to the haunt's status I have posted.
 
+**Acceptance Criteria**
+* User must be logged in
+* Need an edit button on hauntlist page
+* ?? Need clarification on haunt status
+
 ### Deleting hauntlists
 - As a logged in user, I want to be able to delete my hauntlists by clicking a Delete button associated with the hauntlist on that haunt's edit page.
   - When I'm on the /hauntlist/:id/edit page:
     - I can click "Delete" to permanently delete a hauntlist I have posted.
+    - I do not want to accidentally delete my list 
+
+**Acceptance Criteria**
+* need delete button on hauntlists/edit page
+* should have a confirmation dialogue to prevent accidental deletion
 
 ## Haunt
 
@@ -80,3 +98,13 @@
 - As a logged in or logged out user, I want to be able to view a specific haunt and its associated haunt reviews and those haunt review's comments.
   - When I'm on the /haunt/:id page:
     - I can view the content of the haunt, as well as the associated haunt review and haunt review comments.
+
+### Review Haunt 
+As a logged in user, I want to be able to write a review for a haunt using a 5 star rating system and textual feedback. 
+
+### Update Review 
+As a logged in user, I want to be able to edit the reviews I own by clicking an Edit button associated with the review on the Haunt’s page.  
+
+### Delete Review 
+As a logged in user, I want to be able to delete the reviews I own by clicking a Delete button associated with the review’s edit option on the Haunt’s page.
+When I’m on the  /haunt/:id, or /users/:id/haunt pages:  
