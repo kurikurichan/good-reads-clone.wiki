@@ -1,8 +1,8 @@
 ## Welcome to the Good Deeds planning wiki!
 
-Welcome to Good Deeds, a clone of [Goodreads](https://www.goodreads.com/) made as a beginner full stack project by the coolest group of week 12 App Academy students. 
+Welcome to Good Haunts, a clone of [Goodreads](https://www.goodreads.com/) made as a beginner full stack project by the coolest group of week 12 App Academy students. 
 
-On Good Deeds, you can make a user profile and browse hot real estate locations, review them, and even plan and record your visits to them!
+On Good Haunts, our spooky users can create accounts in order to find, scope out and review the best haunted locations. They can organize lists containing places they've haunted already, places they want to haunt, and the place they are currently haunting. Ghosts can also review the places they are and have been so other ghosts can also get the inner scoop!
 
 ## [Feature List](https://github.com/kurikurichan/good-reads-clone/wiki/Feature-List)
 
