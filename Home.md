@@ -1,4 +1,4 @@
-## Welcome to the Good Deeds planning wiki!
+## Welcome to the Good Haunts planning wiki!
 
 Welcome to Good Haunts, a clone of [Goodreads](https://www.goodreads.com/) made as a beginner full stack project by the coolest group of week 12 App Academy students. 
 
