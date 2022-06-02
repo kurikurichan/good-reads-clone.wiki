@@ -34,31 +34,31 @@
   - While on any page of the site:
     - I can log out of my account and be redirected to a login page.
 
-## DeedLists
+## Haunt Lists
 
-### Create deedlists
-- As a logged in user, I want to be able to post new deedlists
-  - When I'm on the `/new-deedlist` page:
-    - I can write and submit a new deedlist
+### Create hauntlists
+- As a logged in user, I want to be able to post new hauntlists
+  - When I'm on the `/new-hauntlist` page:
+    - I can write and submit a new hauntlist
 
-### View deedlists
-- As a logged in or logged out user, I want to be able to view a selection of the most recent deedlists.
-  - When I'm on the /deedlists page:
-    - I can view the ten most recently posted deedlists.
+### View hauntlists
+- As a logged in or logged out user, I want to be able to view a selection of the most recent hauntlists.
+  - When I'm on the /hauntlists page:
+    - I can view the ten most recently posted hauntlists.
 
-### Updating deedlists
-- As a logged in user, I want to be able to edit my deedlists by clicking an Edit button associated with the deedlist on that deedlist page.
-  - When I'm on the /deedlist/:id, or /users/:id/deedlist pages:
-    - I can click the status to make a change to the deed's status I have posted.
+### Updating hauntlists
+- As a logged in user, I want to be able to edit my hauntlists by clicking an Edit button associated with the hauntlist on that hauntlist page.
+  - When I'm on the /hauntlist/:id, or /users/:id/hauntlist pages:
+    - I can click the status to make a change to the haunt's status I have posted.
 
-### Deleting deedlists
-- As a logged in user, I want to be able to delete my deedlists by clicking a Delete button associated with the deedlist on that deed's edit page.
-  - When I'm on the /deedlist/:id/edit page:
-    - I can click "Delete" to permanently delete a deedlist I have posted.
+### Deleting hauntlists
+- As a logged in user, I want to be able to delete my hauntlists by clicking a Delete button associated with the hauntlist on that haunt's edit page.
+  - When I'm on the /hauntlist/:id/edit page:
+    - I can click "Delete" to permanently delete a hauntlist I have posted.
 
-## Deed
+## Haunt
 
-### View deed
-- As a logged in or logged out user, I want to be able to view a specific deed and its associated deed reviews and those deed review's comments.
-  - When I'm on the /deed/:id page:
-    - I can view the content of the deed, as well as the associated deed review and deed review comments.
+### View haunt
+- As a logged in or logged out user, I want to be able to view a specific haunt and its associated haunt reviews and those haunt review's comments.
+  - When I'm on the /haunt/:id page:
+    - I can view the content of the haunt, as well as the associated haunt review and haunt review comments.
