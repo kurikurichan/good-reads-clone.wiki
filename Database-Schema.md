@@ -1,4 +1,4 @@
-![database_schema](https://user-images.githubusercontent.com/8907997/171515652-4b19ac59-d080-4155-b5f9-8714bd7814e2.PNG)
+![database_schema (1)](https://user-images.githubusercontent.com/8907997/171775390-d79065e5-dc38-41d6-83b8-f63164f1b482.PNG)
 
 
 * Users
