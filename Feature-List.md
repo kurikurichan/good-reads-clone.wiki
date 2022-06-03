@@ -39,3 +39,4 @@
 ## Bonus Features
 * Search for haunts
 * Display haunts with specific genre
+* Follow other users
