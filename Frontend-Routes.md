@@ -55,7 +55,8 @@ Logged in users can create new hauntlists
 I can view all haunts inside my hauntlist and if the user owns the hauntlist, add a haunt to that list
 
 * GET /hauntlists/:id
-* POST /hauntlist/:id
+* POST /hauntlists/:id
+* DELETE /hauntlists/:id
 
 ## /hauntlists/:id/edit
 ### User can remove haunts from hauntlist or delete hauntlist
@@ -63,21 +64,3 @@ Owner of hauntlist can remove haunts or change the title
 
 * GET /hauntlists/:id/edit
 * POST /hauntlists/:id/edit
-
-
-## /hauntlists/:id/delete
-### Owner of hauntlists can delete the list
-While editing the hauntlist user can click delete button
-
-* POST /hauntlists/:id/delete
-
-
-POST /fauxtweets
-/fauxtweets/:id
-This page displays individual FauxTweets with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the FauxTweet, this page also displays an update and delete button. Logged in users can FauxLike the FauxTweet and FauxComments on this page, and can post FauxComments. The logged in owners of those FauxComments can update or delete them.
-
-GET /fauxtweets/:id
-POST /fauxtweets/:id/fauxlikes
-DELETE /fauxtweets/:id/fauxlikes
-POST /fauxtweets/:id/fauxcomments
-DELETE /fauxtweets/:id/fauxcomments
