@@ -2,8 +2,8 @@
 
 
 * Users
-* Deeds
-* deedLists 
+* Haunts
+* hauntLists 
 * genre_types
 * reviews
 * review_comments
