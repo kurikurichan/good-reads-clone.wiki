@@ -52,7 +52,7 @@
 * Logout button should be in the navigation bar & accessible from any page
 * Upon logout, redirect to login page
 
-### User Profile Page
+### User Profile Page (Edit/Delete Profile)
 - As a logged-in user (not a demo user), I want to be able to view my profile to view information about my account, see the information tied to my account like my haunt lists, and be able to edit my profile or delete my account from there. 
 
 **Acceptance Criteria**
