@@ -52,6 +52,16 @@
 * Logout button should be in the navigation bar & accessible from any page
 * Upon logout, redirect to login page
 
+### User Profile Page
+- As a logged-in user (not a demo user), I want to be able to view my profile to view information about my account, see the information tied to my account like my haunt lists, and be able to edit my profile or delete my account from there. 
+
+**Acceptance Criteria**
+* Profile should have user's information 
+* Profile needs haunt lists 
+* Profile should have an edit button
+* User should be be able to delete their own account
+* Exception is a demo user- they should not be able to delete their account 
+
 ## Haunt Lists
 
 ### Create hauntlists
