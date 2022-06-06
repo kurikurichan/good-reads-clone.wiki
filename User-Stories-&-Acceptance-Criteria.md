@@ -2,6 +2,19 @@
 
 ## Users
 
+### Splash Page
+- As a site visitor or a registered user, I want to land on a splash page that shows me exactly what the site is about, and has clear buttons that I can follow to log in or sign up
+  - So that I can understand the site's purpose
+  - So that I can easily make an account if I want to 
+  - So that I can sign in
+- As a registered user, I want to see what is new on the site and easily find a log in button
+  - So that I can log in 
+
+**Acceptance Criteria**
+* Page should be attractive
+* Page should clearly show the purpose of the site
+* Log in and signup buttons should be easily accessible
+
 ### Sign Up
 - As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   - When I'm on the /signup page:
