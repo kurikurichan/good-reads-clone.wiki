@@ -17,3 +17,14 @@ A logged in user can edit or delete reviews they have posted.
 
 * PUT/PATCH /reviews/:id
 * DELETE /reviews/:id
+
+## /comments
+A logged in user can create a review comment without reloading the page.
+
+* POST /comments
+
+## /comments/:id
+A logged in user can edit or delete a review comment that they own without reloading the page.
+
+* PUT/PATCH /comments/:id
+* DELETE /comments/:id
