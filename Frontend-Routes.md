@@ -71,3 +71,22 @@ I can view all haunts inside my hauntlist and if the user owns the hauntlist, ad
 Owner of hauntlist can remove haunts or change the title
 
 * GET /hauntlists/:id/edit
+
+## /users/:id
+### View a specific user page
+Shows a user profile page
+
+* GET /users/:id
+
+## /users/:id/edit
+### Edit user options or delete the user
+A user can edit or delete their own account
+
+* GET /users/:id/edit
+
+## /users
+### Edits of users submitted here
+When a user submits a user edit form PUT/PATCH/DELETE to users
+
+* PUT/PATCH /users
+* DELETE /users
