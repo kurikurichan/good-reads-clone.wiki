@@ -1,6 +1,6 @@
 # User-facing routes
 
-##/login
+## /login
 ### Log in page
 This page displays a log in form
 
@@ -43,6 +43,14 @@ Users can score and write a text about a haunt
 Users can create a review for a haunt
 
 * POST /reviews
+* PUT/PATCH /reviews
+* DELETE
+
+## /reviews/:id/edit
+### Show a form to edit a review
+This allows you to view a form to edit or delete a review that you own
+
+* GET /reviews/:id/edit
 
 ## /hauntlists
 ### This route allows users to create new hauntlists
@@ -55,7 +63,7 @@ Logged in users can create new hauntlists
 I can view all haunts inside my hauntlist and if the user owns the hauntlist, add a haunt to that list
 
 * GET /hauntlists/:id
-* POST /hauntlists/:id
+* PUT/PATCH /hauntlists/:id
 * DELETE /hauntlists/:id
 
 ## /hauntlists/:id/edit
@@ -63,4 +71,3 @@ I can view all haunts inside my hauntlist and if the user owns the hauntlist, ad
 Owner of hauntlist can remove haunts or change the title
 
 * GET /hauntlists/:id/edit
-* POST /hauntlists/:id/edit
