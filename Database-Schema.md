@@ -1,5 +1,4 @@
-![database_schema (1)](https://user-images.githubusercontent.com/8907997/171775390-d79065e5-dc38-41d6-83b8-f63164f1b482.PNG)
-
+![database_schema](https://user-images.githubusercontent.com/23273919/172880721-8e42ef9e-6172-4f3d-b564-455b6032e626.PNG)
 
 * Users
 * Haunts
